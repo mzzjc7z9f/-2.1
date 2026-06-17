@@ -1,0 +1,268 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0f1419;
+  color: #e0e6ed;
+  font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== Layout ===== */
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  flex: 0 0 auto;
+  background: #1a2129;
+  padding: 12px 16px;
+  border-bottom: 1px solid #2a3441;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e0e6ed;
+}
+
+.header-info {
+  font-size: 12px;
+  color: #8a96a3;
+}
+
+.main {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 12px;
+}
+
+.tab-bar {
+  flex: 0 0 auto;
+  display: flex;
+  background: #1a2129;
+  border-top: 1px solid #2a3441;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 4px;
+  text-align: center;
+  font-size: 11px;
+  color: #8a96a3;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+}
+
+.tab.active {
+  color: #4a9eff;
+  border-top: 2px solid #4a9eff;
+  padding-top: 10px;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: #1a2129;
+  border: 1px solid #2a3441;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #b8c2cc;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.card-body {
+  font-size: 14px;
+  color: #e0e6ed;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #4a9eff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn:active {
+  background: #3a8eef;
+}
+
+.btn-secondary {
+  background: #2a3441;
+  color: #e0e6ed;
+}
+
+.btn-secondary:active {
+  background: #3a4451;
+}
+
+.btn-full {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.btn-row .btn {
+  flex: 1;
+}
+
+/* ===== News ===== */
+.news-list {
+  list-style: none;
+}
+
+.news-item {
+  padding: 10px;
+  background: #1a2129;
+  border: 1px solid #2a3441;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.news-time {
+  font-size: 11px;
+  color: #6a7684;
+  margin-bottom: 4px;
+}
+
+.news-text {
+  color: #e0e6ed;
+}
+
+.news-empty {
+  text-align: center;
+  color: #6a7684;
+  padding: 20px;
+  font-size: 13px;
+}
+
+/* ===== Tables ===== */
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.standings-table th {
+  background: #2a3441;
+  color: #b8c2cc;
+  padding: 6px 4px;
+  font-weight: 500;
+  text-align: center;
+  font-size: 11px;
+}
+
+.standings-table td {
+  padding: 8px 4px;
+  border-bottom: 1px solid #2a3441;
+  text-align: center;
+}
+
+.standings-table td.club-name {
+  text-align: left;
+  color: #e0e6ed;
+}
+
+.standings-table tr.player-club td {
+  background: #1f3147;
+  color: #4a9eff;
+}
+
+.rank-cell {
+  width: 28px;
+  color: #8a96a3;
+}
+
+.points-cell {
+  font-weight: 600;
+  color: #e0e6ed;
+}
+
+/* ===== Misc ===== */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #2a3441;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row-label {
+  color: #8a96a3;
+  font-size: 13px;
+}
+
+.row-value {
+  color: #e0e6ed;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.section-title {
+  font-size: 12px;
+  color: #8a96a3;
+  letter-spacing: 1px;
+  margin: 16px 0 8px 0;
+}
+
+.section-title:first-child {
+  margin-top: 0;
+}
+
+.empty {
+  text-align: center;
+  color: #6a7684;
+  padding: 24px;
+  font-size: 13px;
+}
